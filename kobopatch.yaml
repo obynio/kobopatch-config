@@ -36,6 +36,8 @@ overrides:
     Remove beta features not supported text: yes
     Remove line from bottom tab bar: yes
     Remove title from reading header/footer: yes
+    Disable menu swipe gesture: no
+    Disable forward/backward swipe Gestures: no
 
 files:
   # Fonts

@@ -1,5 +1,5 @@
 #!/bin/bash
-export TAILSCALE_VERSION=1.104.7
+export TAILSCALE_VERSION=1.106.4
 
 cd "$(dirname "$0")"
 if [ ! -f src/tailscale-${TAILSCALE_VERSION}-arm.tgz ]; then
