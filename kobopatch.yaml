@@ -87,10 +87,10 @@ files:
   # pkg/dropbear-8b57957/rules/96-dropbear.rules: etc/udev/rules.d/96-dropbear.rules
 
   # NickelDBus
-  pkg/nickeldbus-f3a8c18/etc/dbus-1/system.d/com-github-shermp-nickeldbus.conf: etc/dbus-1/system.d/com-github-shermp-nickeldbus.conf
-  pkg/nickeldbus-f3a8c18/mnt/onboard/.adds/nickeldbus: mnt/onboard/.adds/nickeldbus
-  pkg/nickeldbus-f3a8c18/usr/bin/qndb: usr/bin/qndb
-  pkg/nickeldbus-f3a8c18/usr/local/Kobo/imageformats/libndb.so: usr/local/Kobo/imageformats/libndb.so
+  # pkg/nickeldbus-f3a8c18/etc/dbus-1/system.d/com-github-shermp-nickeldbus.conf: etc/dbus-1/system.d/com-github-shermp-nickeldbus.conf
+  # pkg/nickeldbus-f3a8c18/mnt/onboard/.adds/nickeldbus: mnt/onboard/.adds/nickeldbus
+  # pkg/nickeldbus-f3a8c18/usr/bin/qndb: usr/bin/qndb
+  # pkg/nickeldbus-f3a8c18/usr/local/Kobo/imageformats/libndb.so: usr/local/Kobo/imageformats/libndb.so
 
   # Tweaks
   config/tweaks/settings.ini: mnt/onboard/.adds/tweaks/settings.ini

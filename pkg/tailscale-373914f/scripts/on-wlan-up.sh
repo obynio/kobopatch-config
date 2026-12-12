@@ -7,4 +7,4 @@ then
     exit
 fi
 
-tailscale up
+tailscale up --accept-dns=false
